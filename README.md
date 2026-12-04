@@ -1,14 +1,6 @@
-![Never Stop Dreaming](https://raw.githubusercontent.com/LLiko08/LLiko08/main/banner_v3.jpg)
-
 <div align="center">
 
 # <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="35"> Hey, I'm Liko
-
-**Scripter | Cybersecurity Passionate | Game Developer**
-
----
-
-### 🧠 *"I'm not just interested in using technology — I want to understand how it thinks."*
 
 </div>
 
@@ -23,7 +15,7 @@ It's not enough for me to know that something works — I want to understand **_
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="25"> Currently Learning
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="25"> Currently Doing
 
 - 🧠 How **Large Language Models (LLM)** work internally  
 - 🔐 **Active defense** techniques in cybersecurity  
@@ -58,18 +50,6 @@ It's not enough for me to know that something works — I want to understand **_
 
 ---
 
-## 🔗 Connect with me
-
-<div align="center">
-
-[![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordapp.com/users/liko.sys)
-[![Portfolio](https://img.shields.io/badge/-Website-FF6B35?style=flat-square&logo=firefox&logoColor=white)](https://guns.lol/liko.sys)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LLiko08tu)
-
-</div>
-
----
-
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="25"> GitHub Stats
 
 <div align="center">
@@ -80,4 +60,5 @@ It's not enough for me to know that something works — I want to understand **_
 
 ---
 
-![gif](https://raw.githubusercontent.com/LLiko08/LLiko08/main/never_stop_dreaming_loop.gif)
+![Larp till death](./larp-till-death.gif)
+
