@@ -54,7 +54,9 @@ It's not enough for me to know that something works — I want to understand **_
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=LLiko08&theme=dark&hide_border=true" alt="GitHub Streak" width="60%"/>
+<a href="https://github.com/7LLiko?tab=overview#year-list-container">
+  <img src="https://streak-stats.demolab.com/?user=7LLiko&amp;theme=dark&amp;hide_border=true" alt="GitHub contributions and streaks for 7LLiko" width="60%"/>
+</a>
 
 </div>
 
