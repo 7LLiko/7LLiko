@@ -8,7 +8,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Bullseye.png" width="25"> About Me
 
-I'm a **4th year ITIS student**, passionate about **AI and cybersecurity**.  
+I'm a **5th year ITIS student**, passionate about **AI and cybersecurity**.  
 It's not enough for me to know that something works — I want to understand **_why_** it works and **_how_** it reasons.
 
 > <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="20"> **Final Goal:** Build a tech startup that combines AI and security to solve real problems.
